@@ -19,6 +19,6 @@ Reach out at [jimmy.chen@duke.edu](mailto:jimmy.chen@duke.edu).
 - **[StarTrack](https://ntstartrack.org)** (Jan 2025-Present) · Real-time community leaderboard for Nitro Type, one of the most popular educational typing games globally.
 - **[BUILD](https://walkthru-delta.vercel.app/)** (Nov 2026) · Turns written home briefs into editable, rule-checked floor plans and interactive 3D walkthroughs; built at Duke Cube Buildathon 2026.
 - **[ReachCare](https://reachcare.vercel.app/)** (Oct 2026) · Helps hospitals choose potential sites for free mobile clinics using public health data; built at HackNC.
-- **[YouFen](https://www.youfen.app/en)** (Jul 2026) · No-code community governance platform with on-chain voting. Built and presented in Mandarin at AdventureX, China’s largest hackathon.
+- **[YouFen](https://www.youfen.app/en)** (Jul 2026) · No-code community governance platform with on-chain voting; built and presented in Mandarin at AdventureX, China’s largest hackathon.
 - **[Variantle](https://jimmxchen.github.io/variantle/)** (Jun 2026) · Chess-opening guessing game inspired by Wordle and Chessle, spanning the 8 Lichess chess variants.
 - **Ignition** (Jan 2026-Apr 2026) · Disaster-response UAV for medical supply delivery capable of reaching 0-60 mph in 0.694 seconds; received $800 in Bowman-Brockman Endowment funding.
