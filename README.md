@@ -14,8 +14,8 @@ Reach out at [jimmy.chen@duke.edu](mailto:jimmy.chen@duke.edu).
 
 ## Selected projects
 
-- **[StreamCare](https://hackharvard2026-web.vercel.app/)** (Oct 2026-Present) · Modular computer vision framework for at-home remote assessments of rare diseases for clinicians; a Regeneron track winner at HackHarvard 2026.
-- **DevTrust** (Jul 2026-Present) · CLI tool that analyzes GitHub star activity and account behavior to assess whether a repository’s popularity is trustworthy.
+- **[StreamCare](https://hackharvard2026-web.vercel.app/)** (Oct 2026-Present) · **A Regeneron track winner at HackHarvard 2026**: Modular computer vision framework for at-home remote assessments of rare diseases for clinicians
+- **DevTrust** (Jul 2026-Present) · CLI tool that analyzes GitHub star activity and account behavior to conduct due diligence and assess whether a repository’s popularity is trustworthy.
 - **[StarTrack](https://ntstartrack.org)** (Jan 2025-Present) · Real-time community leaderboard for Nitro Type, one of the most popular educational typing games globally.
 - **[BUILD](https://walkthru-delta.vercel.app/)** (Nov 2026) · Turns written home briefs into editable, rule-checked floor plans and interactive 3D walkthroughs; built at Duke Cube Buildathon 2026.
 - **[ReachCare](https://reachcare.vercel.app/)** (Oct 2026) · Helps hospitals choose potential sites for free mobile clinics using public health data; built at HackNC.
